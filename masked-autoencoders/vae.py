@@ -108,3 +108,4 @@ def run_training():
     optimizer = optim.AdamW(model.parameters(), lr=0.0001)
     train(model, F.mse_loss, optimizer, train_data, val_data, 100)
     return model
+
